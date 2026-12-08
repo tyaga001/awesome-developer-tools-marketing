@@ -163,6 +163,7 @@ This section provides comprehensive insights and strategies for marketing to dev
 - [Mailchimp](https://mailchimp.com/) - Popular email marketing platform with automation features.
 - [ConvertKit](https://convertkit.com/) - Email marketing tool designed for creators, including developers.
 - [Substack](https://substack.com/) - Platform for subscription newsletters, popular among tech writers.
+- [FairValid](https://fairvalid.com) - Verify email addresses through a web app, API or authenticated MCP connector, with shared monthly free credits.
 
 ## SEO for Developers
 
