@@ -83,6 +83,7 @@ This section covers strategies and resources for effective content marketing in 
 - [Confluence](https://www.atlassian.com/software/confluence): Team workspace with a feature-rich, organized landing page.
 - [Miro](https://miro.com/): Visual collaboration tool with an interactive, engaging homepage.
 - [Stream](https://getstream.io/): Chat and activity feeds with a clear value proposition.
+- [Feedvote](https://feedvote.app) - Public customer feedback boards, roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 #### Design & Frontend
 - [Framer](https://www.framer.com/): Web design tool with an eye-catching, interactive landing page.
