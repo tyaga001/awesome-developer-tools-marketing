@@ -74,6 +74,7 @@ This section covers strategies and resources for effective content marketing in 
 - [Datadog](https://www.datadoghq.com/): Monitoring and analytics with clear use-case presentations.
 - [New Relic](https://newrelic.com/): Observability platform with a strong value proposition.
 - [Sentry](https://sentry.io/): Error tracking with developer-friendly language and design.
+- [SponsorRadar](https://www.sponsorradar.io): Podcast and newsletter sponsorship intelligence directory with 5,000+ indexed shows, active sponsor renewal tracking, and CPM rate benchmarks.
 
 #### Security & Authentication
 - [Auth0](https://auth0.com/): Authentication platform with a clean, trust-building layout.
